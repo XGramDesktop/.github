@@ -4,8 +4,8 @@
 
 ### A customizable Telegram desktop client for Windows
 
-[![Documentation](https://img.shields.io/badge/docs-XGram-48A4FF?style=for-the-badge)](https://youknowimhigh.github.io/XGramDocs/)
-[![Releases](https://img.shields.io/badge/releases-GitHub-8F6CFF?style=for-the-badge)](https://github.com/youknowimhigh/XGramDesktop/releases)
+[![Documentation](https://img.shields.io/badge/docs-XGram-48A4FF?style=for-the-badge)](https://xgramdesktop.github.io/XGramDocs/)
+[![Releases](https://img.shields.io/badge/releases-GitHub-8F6CFF?style=for-the-badge)](https://github.com/XGramDesktop/XGramDesktop/releases)
 
 </div>
 
@@ -17,14 +17,14 @@ XGram Desktop is a configurable Telegram client with tools for multi-account wor
 
 | Project | Description |
 | --- | --- |
-| [XGramDesktop](https://github.com/youknowimhigh/XGramDesktop) | Source code, Windows builds and releases. |
-| [XGramDocs](https://github.com/youknowimhigh/XGramDocs) | Official XGram guides and documentation. |
+| [XGramDesktop](https://github.com/XGramDesktop/XGramDesktop) | Source code, Windows builds and releases. |
+| [XGramDocs](https://github.com/XGramDesktop/XGramDocs) | Official XGram guides and documentation. |
 
 ## Links
 
-- [Documentation](https://youknowimhigh.github.io/XGramDocs/)
-- [Latest releases](https://github.com/youknowimhigh/XGramDesktop/releases)
-- [Report an issue](https://github.com/youknowimhigh/XGramDesktop/issues)
+- [Documentation](https://xgramdesktop.github.io/XGramDocs/)
+- [Latest releases](https://github.com/XGramDesktop/XGramDesktop/releases)
+- [Report an issue](https://github.com/XGramDesktop/XGramDesktop/issues)
 - [Telegram channel](https://t.me/tomatuvorsov)
 
 ## Security
