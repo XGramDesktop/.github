@@ -1,46 +1,23 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/XGramDesktop/XGramDesktop/releases/latest"><img width="100%" src="https://raw.githubusercontent.com/XGramDesktop/.github/main/profile/assets/cover.png" alt="XGram Desktop"></a>
+</p>
 
-# XGram Desktop
+<p align="center">
+  <strong><a href="https://github.com/XGramDesktop/XGramDesktop/releases/latest">Download for Windows</a></strong> &nbsp; · &nbsp; <a href="https://xgramdesktop.github.io/XGramDocs/">Guides</a> &nbsp; · &nbsp; <a href="https://t.me/xgramtalk">XGram Talk</a> &nbsp; · &nbsp; <a href="https://github.com/XGramDesktop/.github/blob/main/profile/README.ru.md">Русский</a>
+</p>
 
-### Customizable Telegram desktop client for Windows
+Use XGram to keep work and personal chats in one window. See conversations from every account together, or switch to a single account whenever you like.
 
-[![XGram Desktop](https://img.shields.io/badge/XGRAM%20DESKTOP-48A4FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XGramDesktop/XGramDesktop)
-[![Documentation](https://img.shields.io/badge/DOCUMENTATION-8F6CFF?style=for-the-badge&logo=readthedocs&logoColor=white)](https://xgramdesktop.github.io/XGramDocs/)
+## Get started
 
-[Website](https://xgramdesktop.github.io/XGramDocs/) · [Source code](https://github.com/XGramDesktop/XGramDesktop) · [Report an issue](https://github.com/XGramDesktop/XGramDesktop/issues) · [Telegram](https://t.me/tomatuvorsov)
+1. Download the [Windows x64 ZIP](https://github.com/XGramDesktop/XGramDesktop/releases/latest) and extract the entire folder.
+2. Open `XGram.exe` and sign in to Telegram.
+3. Open **XGram Preferences** to find a feature by name.
 
-</div>
+[Updating from an earlier version?](https://xgramdesktop.github.io/XGramDocs/installation.html#update)
 
----
+## Explore the project
 
-## About
-
-XGram Desktop is a configurable Telegram client for Windows. It focuses on a familiar desktop experience while adding tools for multi-account workflows, interface customization and privacy controls.
-
-> XGram is actively developed. Keep a backup of local data before testing a new build.
-
-## Official projects
-
-| Repository | Purpose | Quick link |
-| --- | --- | --- |
-| **XGramDesktop** | Source code, Windows builds and release history. | [Open repository →](https://github.com/XGramDesktop/XGramDesktop) |
-| **XGramDocs** | Installation guides, feature notes and security information. | [Read documentation →](https://xgramdesktop.github.io/XGramDocs/) |
-
-## Getting started
-
-1. Open the [XGramDesktop repository](https://github.com/XGramDesktop/XGramDesktop).
-2. Go to its **Releases** section and download the current Windows build.
-3. Launch XGram and sign in through the standard Telegram interface.
-
-## Links
-
-| | |
-| --- | --- |
-| Documentation | [xgramdesktop.github.io/XGramDocs](https://xgramdesktop.github.io/XGramDocs/) |
-| Source and releases | [github.com/XGramDesktop/XGramDesktop](https://github.com/XGramDesktop/XGramDesktop) |
-| Bug reports | [XGramDesktop Issues](https://github.com/XGramDesktop/XGramDesktop/issues) |
-| Community | [@tomatuvorsov](https://t.me/tomatuvorsov) |
-
-## Security
-
-Never share Telegram sign-in codes, two-step verification passwords, session files or local account data. Download XGram only from the official repository above.
+- [XGram Desktop](https://github.com/XGramDesktop/XGramDesktop) — client source code, build guides and [release notes](https://github.com/XGramDesktop/XGramDesktop/releases).
+- [XGram Guides](https://xgramdesktop.github.io/XGramDocs/) — setup, accounts, features and privacy.
+- [XGram Talk](https://t.me/xgramtalk) — ask questions and share ideas. Found a bug? [Report it on GitHub](https://github.com/XGramDesktop/XGramDesktop/issues/new/choose).
